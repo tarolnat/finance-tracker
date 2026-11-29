@@ -4,4 +4,4 @@
 #hanggangsaankayatayo
 #magpuntakangfairviewpls
 #akolangtalagaangkailanganmo
-#onepolitcallyinclinedgfpls
+#onepolitcallyinformedgfpls
