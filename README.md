@@ -4,7 +4,7 @@
 #hanggangsaankayatayo
 #magpuntakangfairviewpls
 #akolangtalagaangkailanganmo
-#onepolitcallyinformedgfpls
+
 #onenerdyintrovertedgfpls
 #talktomeaspplss
 
