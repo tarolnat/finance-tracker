@@ -4,7 +4,6 @@
 #hanggangsaankayatayo
 #magpuntakangfairviewpls
 #akolangtalagaangkailanganmo
-
 #onenerdyintrovertedgfpls
 #talktomeaspplss
 
