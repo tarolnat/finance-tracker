@@ -1,4 +1,4 @@
 # finance-tracker
 
-#bitch wya
+#bitchwya
 #hanggangsaankayatayo
